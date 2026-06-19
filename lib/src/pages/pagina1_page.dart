@@ -1,4 +1,5 @@
 import 'package:animate_do/animate_do.dart';
+import 'package:animate_do_app/src/pages/twitter_page.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:font_awesome_flutter/font_awesome_flutter.dart';
@@ -15,7 +16,15 @@ class Pagina1Page extends StatelessWidget {
           child: Text('Animate_do'),
         ),
         actions: [
-          IconButton(onPressed: () {}, icon: FaIcon(FontAwesomeIcons.xTwitter)),
+          IconButton(
+            onPressed: () {
+              Navigator.push(
+                context,
+                CupertinoPageRoute(builder: (context) => TwitterPage()),
+              );
+            },
+            icon: FaIcon(FontAwesomeIcons.xTwitter),
+          ),
           SlideInLeft(
             from: 100,
             child: IconButton(
